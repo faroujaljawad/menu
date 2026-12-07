@@ -87,6 +87,6 @@ export default function CustomerMenu() {
         {categories.map(category => <MenuSection key={category.id} category={category} items={visibleItems.filter(item => item.categoryId === category.id)} />)}
       </section>
     </main>
-    <footer className="footer"><strong>فروج الجواد</strong><span>Al-Jawad Chicken</span><small>© 2026 Al-Jawad Chicken</small></footer>
+    <footer className="footer"><strong>فروج الجواد</strong><span>Al-Jawad Chicken</span><small>© alice ibrahim</small></footer>
   </div>;
 }
