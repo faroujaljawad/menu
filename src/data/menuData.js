@@ -26,19 +26,19 @@ export const initialMenuItems = [
   { id: 11, categoryId: 'meals', name: 'وجبة كرسبي 3 قطع', price: 500000, description: '3 قطع كرسبي + سلطة مايونيز + صوص ثوم + صوص حار + صوص شيدر + كبيس + بطاطا', image: '/assets/crispy3.jpg', status: 'available' },
   { id: 12, categoryId: 'meals', name: 'وجبة كريسبي 6 قطع', price: 800000, description: '6 قطع كرسبي + سلطة مايونيز + صوص ثوم + صوص حار + صوص شيدر + كبيس + بطاطا', image: '/assets/crispy6.jpg', status: 'available' },
   { id: 13, categoryId: 'meals', name: 'كعكة دجاج بالجبنة', price: 600000, description: 'كعكة دجاج بالجبنة مشوية على الفحم + كبيس + صوص ثوم + صوص حار + سلطة مايونيز + بطاطا', image: '/assets/chicken-cheese.jpg', status: 'available' },
-  { id: 14, categoryId: 'meals', name: 'وجبة طاووق كبيرة', price: 600000, description: 'ساندويش طاووق كبير + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', image: '', status: 'available' },
-  { id: 15, categoryId: 'meals', name: 'وجبة طاووق وسط', price: 400000, description: 'ساندويش طاووق وسط + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', image: '', status: 'available' },
+  { id: 14, categoryId: 'meals', name: 'وجبة طاووق كبيرة', price: 600000, description: 'ساندويش طاووق كبير + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', image: '/assets/tawook-meal.jpg', status: 'available' },
+  { id: 15, categoryId: 'meals', name: 'وجبة طاووق وسط', price: 400000, description: 'ساندويش طاووق وسط + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', image: '/assets/tawook-meal.jpg', status: 'available' },
   { id: 16, categoryId: 'meals', name: 'وجبة فخاد 6 قطع', price: 600000, description: '6 قطع فخاد مشوية + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', status: 'available' },
   { id: 17, categoryId: 'meals', name: 'وجبة جوانح 8 قطع', price: 450000, description: '8 قطع جوانح مشوية + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', image: '', status: 'available' },
   { id: 18, categoryId: 'meals', name: 'وجبة الجواد', price: 900000, description: 'ساندويش دجاج كبيرة + 3 قطع كرسبي + سلطة مايونيز + صوص ثوم + صوص حار + صوص شيدر + كبيس + بطاطا', image: '/assets/aljawad-meal.jpg', status: 'available' },
   
   // appetizers
-  { id: 19, categoryId: 'appetizers', name: 'موزاريلا ستيكس 3 قطع', price: 150000, description: '', image: '', status: 'available' },
-  { id: 20, categoryId: 'appetizers', name: 'موزاريلا ستيكس 6 قطع', price: 300000, description: '', image: '', status: 'available' },
+  { id: 19, categoryId: 'appetizers', name: 'موزاريلا ستيكس 3 قطع', price: 150000, description: '', image: '/assets/sticks3.jpg', status: 'available' },
+  { id: 20, categoryId: 'appetizers', name: 'موزاريلا ستيكس 6 قطع', price: 300000, description: '', image: '/assets/sticks6.jpg', status: 'available' },
   { id: 22, categoryId: 'appetizers', name: 'فتوش', price: 350000, description: 'فتوش طازج.',image:'/assets/fatouch.jpg', status: 'available' },
   { id: 22, categoryId: 'appetizers', name: 'حمص', price: 150000, description: 'حمص.',image:'/assets/homos.jpg', status: 'available' },
   { id: 23, categoryId: 'appetizers', name: 'علبة بطاطا كبيرة', price: 450000, description: 'بطاطا مقلية بحجم كبير.', image: '/assets/fries-large.jpg', status: 'available' },
-  { id: 24, categoryId: 'appetizers', name: 'علبة بطاطا وسط', price: 300000, description: 'بطاطا مقلية بحجم وسط.', status: 'available' },
+  { id: 24, categoryId: 'appetizers', name: 'علبة بطاطا وسط', price: 300000, description: 'بطاطا مقلية بحجم وسط.',image:'/assets/fries-large.jpg', status: 'available' },
 
   // drinks
   { id: 25, categoryId: 'drinks', name: 'مياه', price: 40000, description: 'صغيرة', image: '/assets/water.jpg', status: 'available' },
