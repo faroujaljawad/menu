@@ -60,3 +60,7 @@ Do not use the old “Deploy from a branch” configuration together with this w
 - Category creation/editing/deletion, login/logout, and logo upload remain future backend/admin work, as they were not implemented in the original frontend.
 - The customer menu displays all 20 original items, including the two marked unavailable in the admin mock data, matching the original customer `menu.js` behavior.
 - The admin route uses hash routing (`#/admin`) so GitHub Pages does not need server-side rewrite rules.
+
+
+## Customer menu languages
+The customer-facing menu supports Arabic and English. Use the `EN` / `عربي` button in the header to switch languages. The selection is saved in the browser, and the page direction switches between RTL and LTR automatically. Menu translations are stored as `nameEn` and `descriptionEn` in `src/data/menuData.js`; the Arabic fields remain unchanged so the admin area continues to use the existing data shape.

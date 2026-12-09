@@ -171,6 +171,33 @@ button {
   direction: ltr;
 }
 
+
+.language-toggle {
+  min-width: 42px;
+  height: 42px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+  flex: 0 0 auto;
+  transition: transform .2s ease, background-color .25s ease, border-color .25s ease;
+}
+
+.language-toggle:hover { transform: scale(1.05); }
+
+[data-language="en"] .brand-copy span { text-align: left; }
+[data-language="en"] .item-name,
+[data-language="en"] .item-description,
+[data-language="en"] .category-heading { text-align: left; }
+[data-language="en"] .category-heading h2::after { margin-left: 0; margin-right: auto; }
+
 .theme-toggle {
   width: 42px;
   height: 42px;
