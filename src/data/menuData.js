@@ -9,9 +9,9 @@ export const categories = [
 
 export const initialMenuItems = [
   // grill
-  { id: 1, categoryId: 'grill', name: 'فروج كامل على الفحم', nameEn: 'Whole Charcoal-Grilled Chicken', price: 1300000 , description: 'فروج كامل مشوي على الفحم.', descriptionEn: 'Whole chicken grilled over charcoal.', image: '/assets/whole-chicken.jpg', status: 'available' },
-  { id: 2, categoryId: 'grill', name: 'نصف فروج على الفحم', nameEn: 'Half Charcoal-Grilled Chicken', price: 650000, description: 'نصف فروج مشوي على الفحم.', descriptionEn: 'Half a chicken grilled over charcoal.', image: '/assets/half-chicken.jpg', status: 'available' },
-  { id: 3, categoryId: 'grill', name: 'نصف فروج سفاين على الفحم', nameEn: 'Half Safayen Chicken', price: 750000, description: 'نصف فروج سفاين على الفحم.', descriptionEn: 'Half a Safayen chicken grilled over charcoal.', status: 'available' },
+  { id: 1, categoryId: 'grill', name: 'فروج كامل على الفحم', nameEn: 'Whole Charcoal-Grilled Chicken', price: 1300000 , description: ' فروج كامل مشوي على الفحم + ثوم + حار + كبيس ', descriptionEn: 'Whole chicken grilled over charcoal.', image: '/assets/whole-chicken.jpg', status: 'available' },
+  { id: 2, categoryId: 'grill', name: 'نصف فروج على الفحم', nameEn: 'Half Charcoal-Grilled Chicken', price: 650000, description: 'نصف فروج مشوي على الفحم + ثوم + حار + كبيس', descriptionEn: 'Half a chicken grilled over charcoal.', image: '/assets/half-chicken.jpg', status: 'available' },
+  { id: 3, categoryId: 'grill', name: 'نصف فروج سفاين على الفحم', nameEn: 'Half Safayen Chicken', price: 750000, description: 'نصف فروج سفاين مشوي على الفحم + ثوم + حار + كبيس', descriptionEn: 'Half a Safayen chicken grilled over charcoal.', status: 'available' },
 
   // sandwiches 
   { id: 4, categoryId: 'sandwiches', name: 'ساندويش دجاج كبير', nameEn: 'Large Chicken Sandwich', price: 450000, description: 'ساندويش دجاج بحجم كبير.', descriptionEn: 'A large chicken sandwich.', image: '/assets/sandwich-chicken-large.jpg', status: 'available' },
@@ -29,7 +29,7 @@ export const initialMenuItems = [
   { id: 14, categoryId: 'meals', name: 'وجبة طاووق كبيرة', nameEn: 'Large Tawook Meal', price: 600000, description: 'ساندويش طاووق كبير + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', descriptionEn: 'Large tawook sandwich with coleslaw, garlic sauce, hot sauce, pickles, and fries.', image: '/assets/tawook-meal.jpg', status: 'available' },
   { id: 15, categoryId: 'meals', name: 'وجبة طاووق وسط', nameEn: 'Regular Tawook Meal', price: 400000, description: 'ساندويش طاووق وسط + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', descriptionEn: 'Regular tawook sandwich with coleslaw, garlic sauce, hot sauce, pickles, and fries.', image: '/assets/tawook-meal.jpg', status: 'available' },
   { id: 16, categoryId: 'meals', name: 'وجبة فخاد 6 قطع', nameEn: '6-Piece Grilled Chicken Thighs Meal', price: 600000, description: '6 قطع فخاد مشوية + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', descriptionEn: '6 grilled chicken thighs with coleslaw, garlic sauce, hot sauce, pickles, and fries.', status: 'available' },
-  { id: 17, categoryId: 'meals', name: 'وجبة جوانح 8 قطع', nameEn: '8-Piece Grilled Chicken Wings Meal', price: 450000, description: '8 قطع جوانح مشوية + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', descriptionEn: '8 grilled chicken wings with coleslaw, garlic sauce, hot sauce, pickles, and fries.', image: '', status: 'available' },
+  { id: 17, categoryId: 'meals', name: 'وجبة جوانح 8 ', nameEn: '8 Grilled Chicken Wings Meal', price: 450000, description: '8 قطع جوانح مشوية + سلطة مايونيز + صوص ثوم + صوص حار + كبيس + بطاطا', descriptionEn: '8 grilled chicken wings with coleslaw, garlic sauce, hot sauce, pickles, and fries.', image: '', status: 'available' },
   { id: 18, categoryId: 'meals', name: 'وجبة الجواد', nameEn: 'Al-Jawad Special Meal', price: 900000, description: 'ساندويش دجاج كبيرة + 3 قطع كرسبي + سلطة مايونيز + صوص ثوم + صوص حار + صوص شيدر + كبيس + بطاطا', descriptionEn: 'Large chicken sandwich, 3 crispy chicken pieces, coleslaw, garlic sauce, hot sauce, cheddar sauce, pickles, and fries.', image: '/assets/aljawad-meal.jpg', status: 'available' },
   
   // appetizers
@@ -37,8 +37,8 @@ export const initialMenuItems = [
   { id: 20, categoryId: 'appetizers', name: 'موزاريلا ستيكس 6 قطع', nameEn: '6-Piece Mozzarella Sticks', price: 300000, description: '', descriptionEn: '', image: '/assets/sticks6.jpg', status: 'available' },
   { id: 22, categoryId: 'appetizers', name: 'فتوش', nameEn: 'Fattoush', price: 350000, description: 'فتوش طازج.', descriptionEn: 'Fresh fattoush salad.',image:'/assets/fatouch.jpg', status: 'available' },
   { id: 22, categoryId: 'appetizers', name: 'حمص', nameEn: 'Hummus', price: 150000, description: 'حمص.', descriptionEn: '',image:'/assets/homos.jpg', status: 'available' },
-  { id: 23, categoryId: 'appetizers', name: 'علبة بطاطا كبيرة', nameEn: 'Large Fries', price: 450000, description: 'بطاطا مقلية بحجم كبير.', descriptionEn: 'A large serving of French fries.', image: '/assets/fries-large.jpg', status: 'available' },
-  { id: 24, categoryId: 'appetizers', name: 'علبة بطاطا وسط', nameEn: 'Regular Fries', price: 300000, description: 'بطاطا مقلية بحجم وسط.', descriptionEn: 'A regular serving of French fries.',image:'/assets/fries-large.jpg', status: 'available' },
+  { id: 23, categoryId: 'appetizers', name: ' صحن بطاطا كبير', nameEn: 'Large Fries', price: 450000, description: 'بطاطا مقلية بحجم كبير.', descriptionEn: 'A large serving of French fries.', image: '/assets/fries-large.jpg', status: 'available' },
+  { id: 24, categoryId: 'appetizers', name: 'صحن بطاطا وسط', nameEn: 'Regular Fries', price: 300000, description: 'بطاطا مقلية بحجم وسط.', descriptionEn: 'A regular serving of French fries.',image:'/assets/fries-large.jpg', status: 'available' },
 
   // drinks
   { id: 25, categoryId: 'drinks', name: 'مياه', nameEn: 'Water', price: 40000, description: 'صغيرة', descriptionEn: 'Small bottle.', image: '/assets/water.jpg', status: 'available' },
